@@ -1,0 +1,13 @@
+lead_id,email,company,lead_score,lifecycle_stage,assigned_team,priority,routing_reason,rule_version
+L0179,emma.khan@nova-labs-18.example.com,Nova Labs 18,61,Sales Qualified,Inside Sales,High,Engagement score reached 60,1.0
+L0185,liam.rossi@blue-foods-50.example.com,Blue Foods 50,61,Sales Qualified,Inside Sales,High,Engagement score reached 60,1.0
+L0094,zara.sharma@nova-logistics-61.example.com,Nova Logistics 61,61,Sales Qualified,Inside Sales,High,Engagement score reached 60,1.0
+L0036,noah.mehta@north-labs-33.example.com,North Labs 33,61,Qualified,Inside Sales,Medium,Opportunity in qualification,1.0
+L0104,dev.sharma@bright-retail-26.example.com,Bright Retail 26,61,Qualified,Inside Sales,Medium,Opportunity in qualification,1.0
+L0098,zara.nguyen@orbit-health-5.example.com,Orbit Health 5,55,Qualified,Inside Sales,Medium,Opportunity in qualification,1.0
+L0063,olivia.roy@bright-foods-72.example.com,Bright Foods 72,53,Qualified,Inside Sales,Medium,Opportunity in qualification,1.0
+L0081,omar.iyer@apex-studio-74.example.com,Apex Studio 74,51,Qualified,Inside Sales,Medium,Opportunity in qualification,1.0
+L0217,aarav.mehta@nova-works-63.example.com,Nova Works 63,47,Qualified,Inside Sales,Medium,Opportunity in qualification,1.0
+L0083,sofia.roy@cedar-finance-55.example.com,Cedar Finance 55,47,Qualified,Inside Sales,Medium,Opportunity in qualification,1.0
+L0124,chloe.brown@cedar-studio-19.example.com,Cedar Studio 19,47,Qualified,Inside Sales,Medium,Opportunity in qualification,1.0
+L0222,noah.smith@apex-labs-73.example.com,Apex Labs 73,41,Qualified,Inside Sales,Medium,Opportunity in qualification,1.0

@@ -1,0 +1,11 @@
+lead_id,email,company,lead_score,lifecycle_stage,assigned_team,priority,routing_reason,rule_version
+L0093,kabir.patel@bright-mobility-56.example.com,Bright Mobility 56,36,Renewal,Renewals,High,Contract ending within 90 days,1.0
+L0212,lucas.silva@apex-studio-70.example.com,Apex Studio 70,23,Renewal,Renewals,High,Contract ending within 90 days,1.0
+L0066,zara.smith@bright-logistics-28.example.com,Bright Logistics 28,20,Renewal,Renewals,High,Contract ending within 90 days,1.0
+L0174,omar.rossi@bright-systems-74.example.com,Bright Systems 74,20,Renewal,Renewals,High,Contract ending within 90 days,1.0
+L0138,hana.sharma@pioneer-logistics-62.example.com,Pioneer Logistics 62,20,Renewal,Renewals,High,Contract ending within 90 days,1.0
+L0031,chloe.kapoor@zen-health-58.example.com,Zen Health 58,15,Renewal,Renewals,High,Contract ending within 90 days,1.0
+L0121,omar.singh@nova-retail-97.example.com,Nova Retail 97,13,Renewal,Renewals,High,Contract ending within 90 days,1.0
+L0055,olivia.iyer@summit-systems-99.example.com,Summit Systems 99,12,Renewal,Renewals,High,Contract ending within 90 days,1.0
+L0019,lucas.khan@north-logistics-22.example.com,North Logistics 22,8,Renewal,Renewals,High,Contract ending within 90 days,1.0
+L0065,noah.brown@apex-retail-49.example.com,Apex Retail 49,3,Renewal,Renewals,High,Contract ending within 90 days,1.0

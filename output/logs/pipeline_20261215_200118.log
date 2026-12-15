@@ -1,0 +1,196 @@
+CRM LIFECYCLE ETL PIPELINE
+Run timestamp: 20261215_200118
+
+
+STEP: Extract and standardize
+=============================================
+
+========== EXTRACTING DATA ==========
+leads: 259 rows loaded
+activities: 963 rows loaded
+opportunities: 99 rows loaded
+orders: 68 rows loaded
+tickets: 82 rows loaded
+
+========== STANDARDIZING LEADS ==========
+
+========== STANDARDIZING ACTIVITIES ==========
+
+========== STANDARDIZING OPPORTUNITIES ==========
+
+========== STANDARDIZING ORDERS ==========
+
+========== STANDARDIZING TICKETS ==========
+
+========== SAVING STANDARDIZED DATA ==========
+Saved leads: 259 rows -> C:\Users\bhara\crm-lifecycle-etl\output\clean\leads.csv
+Saved activities: 963 rows -> C:\Users\bhara\crm-lifecycle-etl\output\clean\activities.csv
+Saved opportunities: 99 rows -> C:\Users\bhara\crm-lifecycle-etl\output\clean\opportunities.csv
+Saved orders: 68 rows -> C:\Users\bhara\crm-lifecycle-etl\output\clean\orders.csv
+Saved tickets: 82 rows -> C:\Users\bhara\crm-lifecycle-etl\output\clean\tickets.csv
+
+========== EXTRACTION AND STANDARDIZATION COMPLETE ==========
+Reference date: 2026-11-16
+
+STEP: Validate and deduplicate
+=============================================
+
+VALIDATION SUMMARY
+------------------
+Original leads: 259
+Validated leads: 259
+Lead mappings: 20
+Original activities: 963
+Validated activities: 951
+Validated opportunities: 99
+Validated orders: 66
+Validated tickets: 81
+Rejected records: 15
+Quality issues: 75
+
+Validation outputs saved in: C:\Users\bhara\crm-lifecycle-etl\output
+
+STEP: Score and route leads
+=============================================
+Inside Sales: 12 leads -> inside_sales_queue.csv
+Enterprise Sales: 14 leads -> enterprise_sales_queue.csv
+Customer Success: 9 leads -> customer_success_queue.csv
+Service: 7 leads -> service_queue.csv
+Renewals: 10 leads -> renewals_queue.csv
+Win-back: 7 leads -> win-back_queue.csv
+Account Management: 36 leads -> account_management_queue.csv
+Marketing Nurture: 154 leads -> marketing_nurture_queue.csv
+
+LIFECYCLE ROUTING SUMMARY
+-------------------------
+Canonical leads: 249
+Routed leads: 249
+Unique lead IDs: 249
+
+Leads by lifecycle stage:
+lifecycle_stage
+Nurture            154
+Active Customer     36
+Renewal             10
+Onboarding           9
+Qualified            9
+Negotiation          8
+Lost                 7
+Service              7
+Proposal             6
+Sales Qualified      3
+
+Workload by team:
+assigned_team
+Marketing Nurture     154
+Account Management     36
+Enterprise Sales       14
+Inside Sales           12
+Renewals               10
+Customer Success        9
+Win-back                7
+Service                 7
+
+Priority distribution:
+priority
+Low       161
+Medium     45
+High       43
+
+Saved: C:\Users\bhara\crm-lifecycle-etl\output\lifecycle_routing.csv
+
+STEP: Build SQLite warehouse
+=============================================
+
+LOADING WAREHOUSE DATA
+----------------------
+leads: 249 rows loaded
+activities: 951 rows loaded
+opportunities: 99 rows loaded
+orders: 66 rows loaded
+tickets: 81 rows loaded
+lead_scores: 249 rows loaded
+lifecycle_routing: 249 rows loaded
+lead_id_map: 20 rows loaded
+
+FOREIGN KEY CHECK: PASSED
+SCORE COVERAGE CHECK: PASSED
+
+WAREHOUSE CREATED SUCCESSFULLY
+Database: C:\Users\bhara\crm-lifecycle-etl\output\crm_warehouse.db
+
+STEP: Run SQL analytics
+=============================================
+
+=================================================================
+QUERY 1
+=================================================================
+lifecycle_stage  lead_count
+        Nurture         154
+Active Customer          36
+        Renewal          10
+      Qualified           9
+     Onboarding           9
+    Negotiation           8
+        Service           7
+           Lost           7
+       Proposal           6
+Sales Qualified           3
+
+=================================================================
+QUERY 2
+=================================================================
+     assigned_team priority  lead_count
+Account Management   Medium          36
+  Customer Success     High           9
+  Enterprise Sales     High          14
+      Inside Sales     High           3
+      Inside Sales   Medium           9
+ Marketing Nurture      Low         154
+          Renewals     High          10
+           Service     High           7
+          Win-back      Low           7
+
+=================================================================
+QUERY 3
+=================================================================
+lead_id              company  lifetime_value
+  L0019   North Logistics 22        120000.0
+  L0055    Summit Systems 99        120000.0
+  L0031        Zen Health 58         60000.0
+  L0139        Apex Foods 36         60000.0
+  L0175       Summit Labs 79         60000.0
+  L0065       Apex Retail 49         24000.0
+  L0093   Bright Mobility 56         12000.0
+  L0121       Nova Retail 97         12000.0
+  L0138 Pioneer Logistics 62         12000.0
+  L0212       Apex Studio 70         12000.0
+  L0066  Bright Logistics 28          5000.0
+  L0123     North Finance 65          5000.0
+  L0174    Bright Systems 74          5000.0
+
+=================================================================
+QUERY 4
+=================================================================
+     source  total_leads  sql_or_better_leads  conversion_percentage
+   Referral           34                    7                  20.59
+    Website           45                    6                  13.33
+ Trade Show           34                    3                   8.82
+    Webinar           34                    3                   8.82
+    Partner           36                    3                   8.33
+   Outbound           32                    2                   6.25
+Paid Search           34                    2                   5.88
+
+=================================================================
+QUERY 5
+=================================================================
+lead_id              company  high_severity_ticket_count  lifetime_value
+  L0118   Pioneer Finance 91                           1        120000.0
+  L0139        Apex Foods 36                           1         60000.0
+  L0175       Summit Labs 79                           1         60000.0
+  L0228       Apex Health 48                           1         24000.0
+  L0133      Cedar Studio 72                           1         12000.0
+  L0037 Pioneer Logistics 58                           1          5000.0
+  L0123     North Finance 65                           1          5000.0
+
+PIPELINE COMPLETED SUCCESSFULLY

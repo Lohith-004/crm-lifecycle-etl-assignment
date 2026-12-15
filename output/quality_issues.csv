@@ -1,0 +1,76 @@
+source_file,record_id,field,issue,severity
+leads.csv,L0006,phone,Placeholder phone number,Low
+leads.csv,L0007,phone,Placeholder phone number,Low
+leads.csv,L0008,phone,Placeholder phone number,Low
+leads.csv,L0010,phone,Placeholder phone number,Low
+leads.csv,L0014,phone,Placeholder phone number,Low
+leads.csv,L0015,phone,Placeholder phone number,Low
+leads.csv,L0019,phone,Placeholder phone number,Low
+leads.csv,L0021,phone,Placeholder phone number,Low
+leads.csv,L0023,phone,Placeholder phone number,Low
+leads.csv,L0026,phone,Placeholder phone number,Low
+leads.csv,L0028,phone,Placeholder phone number,Low
+leads.csv,L0037,phone,Placeholder phone number,Low
+leads.csv,L0039,phone,Placeholder phone number,Low
+leads.csv,L0040,phone,Placeholder phone number,Low
+leads.csv,L0043,phone,Placeholder phone number,Low
+leads.csv,L0044,phone,Placeholder phone number,Low
+leads.csv,L0045,phone,Placeholder phone number,Low
+leads.csv,L0048,phone,Placeholder phone number,Low
+leads.csv,L0059,phone,Placeholder phone number,Low
+leads.csv,L0062,phone,Placeholder phone number,Low
+leads.csv,L0066,phone,Placeholder phone number,Low
+leads.csv,L0071,phone,Placeholder phone number,Low
+leads.csv,L0074,phone,Placeholder phone number,Low
+leads.csv,L0077,phone,Placeholder phone number,Low
+leads.csv,L0082,phone,Placeholder phone number,Low
+leads.csv,L0088,phone,Placeholder phone number,Low
+leads.csv,L0091,phone,Placeholder phone number,Low
+leads.csv,L0093,phone,Placeholder phone number,Low
+leads.csv,L0096,phone,Placeholder phone number,Low
+leads.csv,L0100,phone,Placeholder phone number,Low
+leads.csv,L0102,phone,Placeholder phone number,Low
+leads.csv,L0109,phone,Placeholder phone number,Low
+leads.csv,L0113,phone,Placeholder phone number,Low
+leads.csv,L0114,phone,Placeholder phone number,Low
+leads.csv,L0118,phone,Placeholder phone number,Low
+leads.csv,L0122,phone,Placeholder phone number,Low
+leads.csv,L0127,phone,Placeholder phone number,Low
+leads.csv,L0129,phone,Placeholder phone number,Low
+leads.csv,L0135,phone,Placeholder phone number,Low
+leads.csv,L0146,phone,Placeholder phone number,Low
+leads.csv,L0151,phone,Placeholder phone number,Low
+leads.csv,L0154,phone,Placeholder phone number,Low
+leads.csv,L0157,phone,Placeholder phone number,Low
+leads.csv,L0159,phone,Placeholder phone number,Low
+leads.csv,L0170,phone,Placeholder phone number,Low
+leads.csv,L0178,phone,Placeholder phone number,Low
+leads.csv,L0182,phone,Placeholder phone number,Low
+leads.csv,L0183,phone,Placeholder phone number,Low
+leads.csv,L0187,phone,Placeholder phone number,Low
+leads.csv,L0191,phone,Placeholder phone number,Low
+leads.csv,L0193,phone,Placeholder phone number,Low
+leads.csv,L0195,phone,Placeholder phone number,Low
+leads.csv,L0200,phone,Placeholder phone number,Low
+leads.csv,L0202,phone,Placeholder phone number,Low
+leads.csv,L0207,phone,Placeholder phone number,Low
+leads.csv,L0211,phone,Placeholder phone number,Low
+leads.csv,L0212,phone,Placeholder phone number,Low
+leads.csv,L0215,phone,Placeholder phone number,Low
+leads.csv,L0220,phone,Placeholder phone number,Low
+leads.csv,L0222,phone,Placeholder phone number,Low
+leads.csv,L0224,phone,Placeholder phone number,Low
+leads.csv,L0225,phone,Placeholder phone number,Low
+leads.csv,L0227,phone,Placeholder phone number,Low
+leads.csv,L0228,phone,Placeholder phone number,Low
+leads.csv,L0234,phone,Placeholder phone number,Low
+leads.csv,L0236,phone,Placeholder phone number,Low
+leads.csv,L8000,email,Missing or invalid email,Medium
+leads.csv,L8001,email,Missing or invalid email,Medium
+leads.csv,L8002,email,Missing or invalid email,Medium
+leads.csv,L8003,email,Missing or invalid email,Medium
+leads.csv,L8004,email,Missing or invalid email,Medium
+leads.csv,L8500,email,Missing or invalid email,Medium
+leads.csv,L8501,email,Missing or invalid email,Medium
+leads.csv,L8502,email,Missing or invalid email,Medium
+leads.csv,L8503,email,Missing or invalid email,Medium

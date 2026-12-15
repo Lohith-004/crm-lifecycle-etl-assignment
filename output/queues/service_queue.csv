@@ -1,0 +1,8 @@
+lead_id,email,company,lead_score,lifecycle_stage,assigned_team,priority,routing_reason,rule_version
+L0118,isha.kapoor@pioneer-finance-91.example.com,Pioneer Finance 91,19,Service,Service,High,High-severity open support ticket,1.0
+L0139,emma.singh@apex-foods-36.example.com,Apex Foods 36,16,Service,Service,High,High-severity open support ticket,1.0
+L0133,rohan.brown@cedar-studio-72.example.com,Cedar Studio 72,15,Service,Service,High,High-severity open support ticket,1.0
+L0175,nina.mehta@summit-labs-79.example.com,Summit Labs 79,15,Service,Service,High,High-severity open support ticket,1.0
+L0037,kabir.roy@pioneer-logistics-58.example.com,Pioneer Logistics 58,14,Service,Service,High,High-severity open support ticket,1.0
+L0123,dev.patel@north-finance-65.example.com,North Finance 65,13,Service,Service,High,High-severity open support ticket,1.0
+L0228,hana.khan@apex-health-48.example.com,Apex Health 48,5,Service,Service,High,High-severity open support ticket,1.0

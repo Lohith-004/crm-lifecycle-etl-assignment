@@ -1,0 +1,15 @@
+lead_id,email,company,lead_score,lifecycle_stage,assigned_team,priority,routing_reason,rule_version
+L0233,rohan.patel@apex-logistics-14.example.com,Apex Logistics 14,61,Negotiation,Enterprise Sales,High,Opportunity in negotiation,1.0
+L0040,kabir.singh@blue-foods-7.example.com,Blue Foods 7,59,Negotiation,Enterprise Sales,High,Opportunity in negotiation,1.0
+L0018,dev.costa@nova-mobility-80.example.com,Nova Mobility 80,55,Negotiation,Enterprise Sales,High,Opportunity in negotiation,1.0
+L0147,sofia.rossi@orbit-systems-26.example.com,Orbit Systems 26,55,Proposal,Enterprise Sales,High,Opportunity in proposal,1.0
+L0197,liam.brown@orbit-health-11.example.com,Orbit Health 11,55,Negotiation,Enterprise Sales,High,Opportunity in negotiation,1.0
+L0158,omar.walker@zen-studio-12.example.com,Zen Studio 12,49,Proposal,Enterprise Sales,High,Opportunity in proposal,1.0
+L0122,olivia.silva@blue-health-27.example.com,Blue Health 27,47,Proposal,Enterprise Sales,High,Opportunity in proposal,1.0
+L0226,isha.kapoor@nova-mobility-85.example.com,Nova Mobility 85,43,Negotiation,Enterprise Sales,High,Opportunity in negotiation,1.0
+L0033,isha.rossi@nova-finance-45.example.com,Nova Finance 45,43,Proposal,Enterprise Sales,High,Opportunity in proposal,1.0
+L0172,rohan.nguyen@zen-health-97.example.com,Zen Health 97,43,Negotiation,Enterprise Sales,High,Opportunity in negotiation,1.0
+L0223,hana.das@summit-finance-75.example.com,Summit Finance 75,43,Proposal,Enterprise Sales,High,Opportunity in proposal,1.0
+L0142,nina.silva@blue-logistics-99.example.com,Blue Logistics 99,41,Negotiation,Enterprise Sales,High,Opportunity in negotiation,1.0
+L0239,dev.patel@pioneer-systems-54.example.com,Pioneer Systems 54,41,Negotiation,Enterprise Sales,High,Opportunity in negotiation,1.0
+L0016,ethan.muller@north-studio-98.example.com,North Studio 98,41,Proposal,Enterprise Sales,High,Opportunity in proposal,1.0

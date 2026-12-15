@@ -1,0 +1,8 @@
+lead_id,email,company,lead_score,lifecycle_stage,assigned_team,priority,routing_reason,rule_version
+L0134,hana.patel@bright-works-57.example.com,Bright Works 57,29,Lost,Win-back,Low,Lead previously marked lost,1.0
+L0072,hana.fox@summit-works-14.example.com,Summit Works 14,25,Lost,Win-back,Low,Lead previously marked lost,1.0
+L0183,emma.fox@nova-finance-35.example.com,Nova Finance 35,22,Lost,Win-back,Low,Lead previously marked lost,1.0
+L0110,maya.garcia@blue-logistics-89.example.com,Blue Logistics 89,20,Lost,Win-back,Low,Lead previously marked lost,1.0
+L0061,emma.singh@cedar-works-49.example.com,Cedar Works 49,6,Lost,Win-back,Low,Lead previously marked lost,1.0
+L0025,zara.walker@zen-labs-30.example.com,Zen Labs 30,4,Lost,Win-back,Low,Lead previously marked lost,1.0
+L0221,noah.rossi@bright-mobility-42.example.com,Bright Mobility 42,2,Lost,Win-back,Low,Lead previously marked lost,1.0

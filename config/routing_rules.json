@@ -1,0 +1,14 @@
+
+{
+  "rule_version": "1.0",
+  "effective_date": "2026-11-16",
+  "sql_score_threshold": 60,
+  "activity_weights": {
+    "web_visit": 2,
+    "email_open": 3,
+    "form_submit": 10,
+    "call": 8,
+    "meeting": 12,
+    "demo_request": 15
+  }
+}

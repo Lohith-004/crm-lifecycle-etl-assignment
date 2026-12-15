@@ -1,0 +1,169 @@
+CRM LIFECYCLE ETL PIPELINE
+Reference date: 2026-11-16
+
+
+STEP: Extract and standardize
+=============================================
+
+========== EXTRACTING DATA ==========
+leads: 259 rows loaded
+activities: 963 rows loaded
+opportunities: 99 rows loaded
+orders: 68 rows loaded
+tickets: 82 rows loaded
+
+========== STANDARDIZING LEADS ==========
+
+========== STANDARDIZING ACTIVITIES ==========
+
+========== STANDARDIZING OPPORTUNITIES ==========
+
+========== STANDARDIZING ORDERS ==========
+
+========== STANDARDIZING TICKETS ==========
+
+========== SAVING STANDARDIZED DATA ==========
+Saved leads: 259 rows -> C:\Users\bhara\crm-lifecycle-etl\output\clean\leads.csv
+Saved activities: 963 rows -> C:\Users\bhara\crm-lifecycle-etl\output\clean\activities.csv
+Saved opportunities: 99 rows -> C:\Users\bhara\crm-lifecycle-etl\output\clean\opportunities.csv
+Saved orders: 68 rows -> C:\Users\bhara\crm-lifecycle-etl\output\clean\orders.csv
+Saved tickets: 82 rows -> C:\Users\bhara\crm-lifecycle-etl\output\clean\tickets.csv
+
+========== EXTRACTION AND STANDARDIZATION COMPLETE ==========
+Reference date: 2026-11-16
+
+STEP: Validate and deduplicate
+=============================================
+
+VALIDATION SUMMARY
+------------------
+Original leads: 259
+Validated leads: 259
+Lead mappings: 20
+Original activities: 963
+Validated activities: 951
+Validated opportunities: 99
+Validated orders: 66
+Validated tickets: 81
+Rejected records: 15
+Quality issues: 75
+
+Validation outputs saved in: C:\Users\bhara\crm-lifecycle-etl\output
+
+STEP: Score and route leads
+=============================================
+Rule version: 1.0
+SQL score threshold: 60
+Reference date: 2026-11-16
+Inside Sales: 12 leads -> inside_sales_queue.csv
+Enterprise Sales: 14 leads -> enterprise_sales_queue.csv
+Customer Success: 9 leads -> customer_success_queue.csv
+Service: 7 leads -> service_queue.csv
+Renewals: 10 leads -> renewals_queue.csv
+Win-back: 7 leads -> win-back_queue.csv
+Account Management: 36 leads -> account_management_queue.csv
+Marketing Nurture: 154 leads -> marketing_nurture_queue.csv
+
+LIFECYCLE ROUTING SUMMARY
+-------------------------
+Canonical leads: 249
+Routed leads: 249
+Unique lead IDs: 249
+
+Leads by lifecycle stage:
+lifecycle_stage
+Nurture            154
+Active Customer     36
+Renewal             10
+Onboarding           9
+Qualified            9
+Negotiation          8
+Lost                 7
+Service              7
+Proposal             6
+Sales Qualified      3
+
+Workload by team:
+assigned_team
+Marketing Nurture     154
+Account Management     36
+Enterprise Sales       14
+Inside Sales           12
+Renewals               10
+Customer Success        9
+Win-back                7
+Service                 7
+
+Priority distribution:
+priority
+Low       161
+Medium     45
+High       43
+
+Saved: C:\Users\bhara\crm-lifecycle-etl\output\lifecycle_routing.csv
+
+STEP: Build SQLite warehouse
+=============================================
+
+LOADING WAREHOUSE DATA
+----------------------
+leads: 249 rows loaded
+activities: 951 rows loaded
+opportunities: 99 rows loaded
+orders: 66 rows loaded
+tickets: 81 rows loaded
+lead_scores: 249 rows loaded
+
+ERROR OUTPUT:
+Traceback (most recent call last):
+  File "C:\Users\bhara\crm-lifecycle-etl\.venv\Lib\site-packages\pandas\io\sql.py", line 2671, in _execute_insert
+    conn.executemany(self.insert_statement(num_rows=1), data_list)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+sqlite3.OperationalError: table lifecycle_routing has no column named rule_version
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\bhara\crm-lifecycle-etl\src\build_warehouse.py", line 273, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\bhara\crm-lifecycle-etl\src\build_warehouse.py", line 220, in main
+    dataframe.to_sql(
+    ~~~~~~~~~~~~~~~~^
+        table_name,
+        ^^^^^^^^^^^
+    ...<2 lines>...
+        index=False
+        ^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\bhara\crm-lifecycle-etl\.venv\Lib\site-packages\pandas\core\generic.py", line 3074, in to_sql
+    return sql.to_sql(
+           ~~~~~~~~~~^
+        self,
+        ^^^^^
+    ...<8 lines>...
+        method=method,
+        ^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\bhara\crm-lifecycle-etl\.venv\Lib\site-packages\pandas\io\sql.py", line 891, in to_sql
+    return pandas_sql.to_sql(
+           ~~~~~~~~~~~~~~~~~^
+        frame,
+        ^^^^^^
+    ...<9 lines>...
+        **engine_kwargs,
+        ^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\bhara\crm-lifecycle-etl\.venv\Lib\site-packages\pandas\io\sql.py", line 2996, in to_sql
+    return table.insert(chunksize, method)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\bhara\crm-lifecycle-etl\.venv\Lib\site-packages\pandas\io\sql.py", line 1172, in insert
+    num_inserted = exec_insert(conn, keys, chunk_iter)
+  File "C:\Users\bhara\crm-lifecycle-etl\.venv\Lib\site-packages\pandas\io\sql.py", line 2673, in _execute_insert
+    raise DatabaseError("Execution failed") from exc
+pandas.errors.DatabaseError: Execution failed
+
+PIPELINE FAILED at step: Build SQLite warehouse
